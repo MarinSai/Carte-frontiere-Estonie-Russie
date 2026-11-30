@@ -62,6 +62,7 @@ for _, r in ne.iterrows():
 print('pays', list(C))
 data = {'K': K, 'lon0': LON0, 'mercLat0': merc(LAT0), 'latK': LATK}
 data['land'] = path(unary_union(list(C.values())), tol=0.003, minarea=0.0015)
+data['rus'] = path(C['RUS'], tol=0.003, minarea=0.0015)
 
 # lacs (Peïpous, Pskov, Võrtsjärv, Ladoga, lacs finlandais…)
 lk = gpd.read_file(f'{base}/ne_10m_lakes.geojson', bbox=BB)

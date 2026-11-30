@@ -3,7 +3,7 @@ const MILLIERS = { fr: ' ', es: '.', it: '.' };
 export const LANGUES = {
   fr: {
     lang: 'fr',
-    titre: 'Après la Finlande, l’Estonie ferme ses points de passage avec la Russie',
+    titre: 'L’Estonie ferme mardi 1er décembre sa frontière routière avec la Russie',
     chapo: 'Points de passage frontaliers avec la Russie au 1er décembre 2026. L’Estonie suspend pour six mois ses cinq points routiers ; les plus proches encore ouverts se trouvent en Lettonie.',
     source: 'Sources : Police et garde-frontières d’Estonie (PPA), Maksu- ja Tolliamet, gouvernement finlandais, ministère letton des Affaires étrangères, ERR, LSM, Natural Earth · Carte : Le Grand Continent',
     cle: ['Fermé le 1er décembre 2026', 'Fermé auparavant', 'Ouvert', 'Voie ferrée (fret seulement)'],
@@ -25,7 +25,7 @@ export const LANGUES = {
   },
   es: {
     lang: 'es',
-    titre: 'Tras Finlandia, Estonia cierra sus pasos fronterizos con Rusia',
+    titre: 'Estonia cierra el martes 1 de diciembre su frontera por carretera con Rusia',
     chapo: 'Pasos fronterizos con Rusia el 1 de diciembre de 2026. Estonia suspende durante seis meses sus cinco pasos por carretera; los más cercanos que siguen abiertos están en Letonia.',
     source: 'Fuentes: Policía y Guardia de Fronteras de Estonia (PPA), Maksu- ja Tolliamet, Gobierno de Finlandia, Ministerio de Asuntos Exteriores de Letonia, ERR, LSM, Natural Earth · Mapa: El Grand Continent',
     cle: ['Cerrado el 1 de diciembre de 2026', 'Cerrado anteriormente', 'Abierto', 'Ferrocarril (solo mercancías)'],
@@ -33,13 +33,13 @@ export const LANGUES = {
     pays: { est: 'Estonia', lva: 'Letonia', fin: 'Finlandia', rus: 'Rusia', blr: 'Bielorrusia' },
     mers: { finlande: ['Golfo', 'de Finlandia'], riga: ['Golfo', 'de Riga'], baltique: ['Mar', 'Báltico'], peipous: ['Lago', 'Peipus'], ladoga: ['Lago', 'Ládoga'] },
     villes: { tallinn: 'Tallin', riga: 'Riga', helsinki: 'Helsinki', spb: 'San Petersburgo', pskov: 'Pskov', tartu: 'Tartu' },
-    tetes: { narva: 'Narva', sudest: 'Sureste de Estonia', lettonie: 'Letonia', lettonieSous: 'Los más cercanos que siguen abiertos', finlande: 'Finlandia', finlandeSous: 'Ocho pasos por carretera cerrados desde diciembre de 2023', finlandeSousE: ['Ocho pasos por carretera', 'cerrados desde diciembre de 2023'] },
+    tetes: { narva: 'Narva', sudest: 'Sureste de Estonia', lettonie: 'Letonia', lettonieSous: 'Los más cercanos que siguen abiertos', finlande: 'Finlandia', finlandeSous: 'Ocho pasos por carretera cerrados desde diciembre de 2023', finlandeSousE: ['Ocho pasos por carretera', 'cerrados desde', 'diciembre de 2023'] },
     passages: (n) => `${n} cruces en 2025`,
     items: {
       narva1: ['Narva-1', null], narva2: ['Narva-2', 'cerrado desde 2022'], narvaRail: ['Ferrocarril', 'mercancías'],
-      saatse: ['Saatse', 'solo peatones'], koidulaRail: ['Koidula', 'tren, cerrado en julio de 2026'], koidula: ['Koidula', null], luhamaa: ['Luhamaa', null],
+      saatse: ['Saatse', 'solo peatones'], koidulaRail: ['Koidula', 'tren, cerrado desde julio'], koidula: ['Koidula', null], luhamaa: ['Luhamaa', null],
       pededze: ['Pededze', 'cerrado en 2023'], vientuli: ['Vientuli', 'cerrado en 2023'],
-      grebneva: ['Grebneva', 'vehículos, con reserva'], karsavaRail: ['Karsava', 'tren, cerrado en julio de 2026'],
+      grebneva: ['Grebneva', 'vehículos, con reserva'], karsavaRail: ['Karsava', 'tren, cerrado desde julio'],
       zilupeRail: ['Zilupe', 'tren, mercancías'], terehova: ['Terehova', 'vehículos, con reserva'],
       vaalimaa: 'Vaalimaa', nuijamaa: 'Nuijamaa', imatra: 'Imatra', vainikkala: 'Vainikkala'
     },
@@ -47,7 +47,7 @@ export const LANGUES = {
   },
   it: {
     lang: 'it',
-    titre: 'Dopo la Finlandia, l’Estonia chiude i valichi con la Russia',
+    titre: 'L’Estonia chiude martedì 1º dicembre il confine stradale con la Russia',
     chapo: 'Valichi di frontiera con la Russia al 1º dicembre 2026. L’Estonia sospende per sei mesi i suoi cinque valichi stradali; i più vicini ancora aperti si trovano in Lettonia.',
     source: 'Fonti: Polizia e guardia di frontiera estone (PPA), Maksu- ja Tolliamet, governo finlandese, ministero degli Esteri lettone, ERR, LSM, Natural Earth · Mappa: Il Grand Continent',
     cle: ['Chiuso il 1º dicembre 2026', 'Chiuso in precedenza', 'Aperto', 'Ferrovia (solo merci)'],
